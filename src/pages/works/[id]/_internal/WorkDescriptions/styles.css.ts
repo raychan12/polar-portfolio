@@ -121,19 +121,19 @@ export const renderedContent = style({
 globalStyle(`${renderedContent} :where(h1)`, {
 	fontSize: '28px',
 	lineHeight: '200%',
-	marginBlock: '16px 8px',
+	marginBlock: '28px 14px',
 });
 
 globalStyle(`${renderedContent} :where(h2)`, {
 	fontSize: '24px',
 	lineHeight: '200%',
-	marginBlock: '16px 8px',
+	marginBlock: '24px 12px',
 });
 
 globalStyle(`${renderedContent} :where(h3)`, {
 	fontSize: '20.8px',
 	lineHeight: '200%',
-	marginBlock: '16px 8px',
+	marginBlock: '20.8px 10.4px',
 });
 
 globalStyle(`${renderedContent} :where(b)`, {
@@ -172,7 +172,7 @@ globalStyle(`${renderedContent} :where(ol)`, {
 });
 
 globalStyle(`${renderedContent} :where(li)`, {
-	paddingLeft: '24px',
+	paddingLeft: '8px',
 });
 
 globalStyle(`${renderedContent} :where(p:empty)`, {
