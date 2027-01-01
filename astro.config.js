@@ -11,7 +11,7 @@ if (ADOBE_PROJECT_ID == null) {
 }
 
 export default defineConfig({
-	site: 'https://ijus.art',
+	site: 'https://ljus.art',
 	vite: {
 		plugins: [vanillaExtractPlugin()],
 		//optimizeDeps: {

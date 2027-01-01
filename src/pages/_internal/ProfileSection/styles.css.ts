@@ -14,7 +14,7 @@ export const content = style({
 	alignItems: 'flex-start',
 	gap: '40px',
 	'@media': {
-		[BreakPoints.SP]: {
+		[BreakPoints.MIN_720]: {
 			flexDirection: 'row',
 		},
 	},
@@ -26,13 +26,13 @@ export const avatar = style({
 
 export const name = style({
 	fontFamily: vars.font.jpMincho,
-	fontSize: '1.25em',
+	fontSize: '20px',
 	fontWeight: 400,
 	WebkitTextStroke: `1px ${vars.color.text.primary}`,
 });
 
 export const bio = style({
-	font: vars.text.jp.description,
+	fontSize: '14px',
 	fontWeight: 400,
 	lineHeight: '200%',
 	marginTop: '16px',
@@ -71,7 +71,7 @@ export const linksList = style({
 	gap: '16px',
 	marginTop: '32px',
 	'@media': {
-		[BreakPoints.SP]: {
+		[BreakPoints.MIN_720]: {
 			flexDirection: 'row',
 			alignItems: 'start',
 			gap: '32px',

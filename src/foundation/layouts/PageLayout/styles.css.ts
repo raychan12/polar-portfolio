@@ -9,10 +9,10 @@ export const main = style({
 	padding: '60px 32px',
 	marginInline: 'auto',
 	'@media': {
-		[BreakPoints.SP]: {
-			padding: '120px 60px',
+		[BreakPoints.MIN_720]: {
+			padding: '120px 64px',
 		},
-		[BreakPoints.PC]: {
+		[BreakPoints.MIN_1000]: {
 			padding: '120px',
 		},
 	},
